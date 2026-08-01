@@ -55,7 +55,7 @@ export const projects: Project[] = [
     description:
       "A restored warehouse opened to sky—volume as exhibition, daylight as curator.",
     image:
-      "https://images.unsplash.com/photo-1487958449943-2429e8be8624?auto=format&fit=crop&w=2400&q=80",
+      "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2400&q=80",
     span: "full",
   },
   {
