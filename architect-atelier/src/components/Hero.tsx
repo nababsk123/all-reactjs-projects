@@ -18,16 +18,16 @@ export function Hero() {
           transition={{ duration: 2.6, ease: [0.16, 1, 0.3, 1] }}
         >
           <Image
-            src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=2400&q=80"
-            alt="Contemporary architectural interior with warm light and concrete planes"
+            src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=2400&q=80"
+            alt="Modern residence with clean concrete planes and warm evening light"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center"
+            className="object-cover object-[center_60%]"
           />
         </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/75 via-ink/25 to-ink/15" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/40 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/30 to-ink/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/45 via-ink/10 to-transparent" />
       </div>
 
       <div className="relative z-10 mx-auto w-full max-w-[1400px] px-5 pb-14 pt-32 md:px-10 md:pb-20">
