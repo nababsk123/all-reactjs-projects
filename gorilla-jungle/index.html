@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#16351f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Gorilla Jungle</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas" aria-label="Gorilla Jungle game"></canvas>
+
+      <div id="hud" class="hud hidden" aria-live="polite">
+        <div class="hud-top">
+          <div class="score-block">
+            <span class="label">Score</span>
+            <span id="hud-score">0</span>
+          </div>
+          <button id="btn-pause" class="icon-btn" aria-label="Pause">⏸</button>
+          <div class="score-block right">
+            <span class="label">Best</span>
+            <span id="hud-best">0</span>
+          </div>
+        </div>
+        <div class="hud-bottom">
+          <div class="distance">
+            <span>Trail</span>
+            <div class="bar"><div id="distance-fill"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="screen-menu" class="overlay">
+        <div class="panel menu-panel">
+          <div class="logo-mark" aria-hidden="true">🦍</div>
+          <h1>Gorilla Jungle</h1>
+          <p class="tagline">Flap through the rainforest. Don’t clip a vine.</p>
+          <button id="btn-play" class="btn primary">Play</button>
+          <button id="btn-how" class="btn">How to Play</button>
+          <div class="audio-row">
+            <button id="btn-music" class="btn compact toggle on" aria-pressed="true">
+              Music On
+            </button>
+            <button id="btn-sfx" class="btn compact toggle on" aria-pressed="true">
+              SFX On
+            </button>
+          </div>
+          <p class="hint">Click, tap, or press Space to flap</p>
+        </div>
+      </div>
+
+      <div id="screen-how" class="overlay hidden">
+        <div class="panel">
+          <h2>How to Play</h2>
+          <ul class="howto">
+            <li>Tap, click, or press <strong>Space</strong> to flap upward.</li>
+            <li>Gravity always pulls the gorilla down.</li>
+            <li>Fly through gaps in trees, vines, bamboo, and rocks.</li>
+            <li>Each gap you clear is worth <strong>1 point</strong>.</li>
+            <li>Avoid the forest floor, canopy, and every obstacle.</li>
+            <li>The jungle speeds up as you score — stay calm!</li>
+          </ul>
+          <button id="btn-how-back" class="btn primary">Got it</button>
+        </div>
+      </div>
+
+      <div id="screen-countdown" class="overlay hidden">
+        <div class="countdown" id="countdown-text">3</div>
+      </div>
+
+      <div id="screen-pause" class="overlay hidden">
+        <div class="panel">
+          <h2>Paused</h2>
+          <p class="tagline">The jungle waits…</p>
+          <button id="btn-resume" class="btn primary">Resume</button>
+          <button id="btn-pause-restart" class="btn">Restart</button>
+          <button id="btn-pause-menu" class="btn">Main Menu</button>
+        </div>
+      </div>
+
+      <div id="screen-over" class="overlay hidden">
+        <div class="panel">
+          <div id="over-face" class="over-face" aria-hidden="true">😵</div>
+          <h2>Game Over</h2>
+          <p id="over-quote" class="quote">Oof. Even kings of the jungle miss a vine.</p>
+          <div class="results">
+            <div>
+              <span class="label">Score</span>
+              <strong id="over-score">0</strong>
+            </div>
+            <div>
+              <span class="label">Best</span>
+              <strong id="over-best">0</strong>
+            </div>
+          </div>
+          <button id="btn-restart" class="btn primary">Restart</button>
+          <button id="btn-share" class="btn">Share Score</button>
+          <button id="btn-over-menu" class="btn">Main Menu</button>
+          <p id="share-status" class="hint hidden"></p>
+        </div>
+      </div>
+
+      <div id="toast" class="toast hidden"></div>
+      <div id="milestone" class="milestone hidden"></div>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
